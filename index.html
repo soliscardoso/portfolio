@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio Soli Cardoso</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="Portfólio de marketing digital, social media e direção criativa para marcas de vários segmentos, em rosa pastel com estrelas, num visual editorial creme, rosa e marrom. Mostra resultados em barras, cases com peças e vídeos, carrosséis autorais, experiência e contato. Quem edita o site tem um modo de edição para trocar textos, imagens e vídeos e salvar. Parecido com um site de portfólio ou media kit editável.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fdf6f3;--pastel:#ffe3ea;--peach:#fde8de;--paper:#fff;--blush:#ffcfdb;--rose:#e8a2b8;--deep:#c9738f;--brown:#4a2e28;--plum:#6b4447;--ink:#2e241b;--soft:#7a6656;--line:#e9e1d6;--onb:#faf7f2;--tx:#2e241b;--tx2:#6f5a4b;--txi:#fdf6f3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(44px,7.4vw,96px)}
+h2{font-size:clamp(34px,5vw,60px)}
+h3{font-size:clamp(26px,3vw,36px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:58ch;margin:18px 0 0}
+nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:22px;padding:14px max(5vw,16px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav b{font:400 22px Gloock,serif;margin-right:auto;display:flex;align-items:center;gap:10px;white-space:nowrap}
+nav b svg{color:var(--rose)}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;position:relative}
+nav a::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;background:var(--rose);transition:right .3s}
+nav a:hover::after{right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 28px;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;transition:background .25s,transform .25s}
+.btn:hover{background:var(--plum);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--blush);color:var(--tx)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.hero{padding-top:clamp(40px,5vw,72px);position:relative;overflow:hidden;background:radial-gradient(60% 80% at 85% 40%,var(--blush),transparent 70%),linear-gradient(180deg,var(--bg),var(--pastel))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:center}
+.role{font-size:14px;font-weight:700;color:var(--plum);margin:0 0 22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.role::before{content:"";width:34px;height:1.5px;background:var(--rose)}
+.hero h1{max-width:12ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.stage{position:relative;height:clamp(420px,46vw,600px)}
+.post{position:absolute;overflow:hidden;background:var(--paper)}
+.post img{width:100%;height:100%;object-fit:cover}
+.p2{inset:0 6% 0 14%;border-radius:999px 999px 24px 24px;background:var(--blush)}
+.p1{width:34%;aspect-ratio:3/4;left:0;bottom:6%;z-index:2;border-radius:18px;border:6px solid var(--bg);box-shadow:0 24px 50px -28px #2e241b80}
+.p3{width:30%;aspect-ratio:3/4;right:0;top:4%;z-index:2;border-radius:18px;border:6px solid var(--bg);box-shadow:0 24px 50px -28px #2e241b80}
+.berry{position:absolute;z-index:3;color:var(--rose)}
+.b1{width:56px;left:8%;top:6%}.b2{width:34px;right:4%;bottom:12%;color:var(--brown)}.b3{width:22px;left:40%;bottom:-1%}
+.float{animation:spin 14s linear infinite}.float2{animation:bob 7s ease-in-out infinite}
+.post.float,.post.float2{animation:none}
+@keyframes spin{to{rotate:360deg}}
+@keyframes bob{50%{translate:0 -10px}}
+.marq{background:var(--rose);color:#2e241b;overflow:hidden;padding:18px 0;white-space:nowrap}
+.marq div{display:inline-flex;gap:38px;animation:mq 40s linear infinite;font:400 22px Gloock,serif}
+.marq span{display:inline-flex;align-items:center;gap:38px}
+.marq span::after{content:"✦";color:#fff;font-size:16px}
+@keyframes mq{to{translate:-50% 0}}
+.results{background:var(--bg);color:var(--ink)}
+.results .lead{color:var(--soft)}
+.results .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:end}
+.bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bar{background:var(--blush);padding:26px 24px;border-radius:22px}.bar:nth-child(2){background:var(--peach)}.bar:nth-child(3){background:var(--pastel)}.bar:nth-child(4){background:#f6d6e0}
+.bar>span{display:flex;flex-direction:column-reverse;gap:6px;font-weight:600;font-size:15px;color:#5d4a3c}
+.bar>span b{font:400 clamp(44px,5vw,64px)/1 Gloock,serif;color:var(--tx)}
+.track{height:4px;border-radius:9px;background:#2e241b14;margin-top:16px;overflow:hidden}
+.fill{height:100%;background:var(--plum)}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+#trabalhos .lead{margin-bottom:12px}
+.case{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:start;padding-block:48px;border-top:1px solid var(--line)}
+.case:first-of-type{margin-top:36px}
+.case h3{font-size:clamp(34px,4vw,52px);margin-top:6px}
+.case p{color:var(--soft);margin:12px 0 0}
+.case p b{color:var(--plum);font-weight:700}
+.tag{display:inline-block;font-size:13px;font-weight:600;border:1px solid var(--rose);color:var(--ink);padding:3px 12px;border-radius:99px;margin:0 6px 8px 0}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;scrollbar-width:thin;scrollbar-color:var(--rose) transparent}
+.shots figure{flex:0 0 auto;margin:0;scroll-snap-align:start;max-width:86vw}
+.shots img,.shots video,.shots .pv img{height:clamp(260px,30vw,380px);width:auto;max-width:86vw;object-fit:contain;border-radius:14px;background:var(--paper);display:block;transition:transform .4s}
+.shots figure.card{width:250px;height:clamp(260px,30vw,380px);background:var(--pastel);border-radius:14px;padding:26px 24px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.shots figure.card:nth-child(3n+2){background:var(--peach)}.shots figure.card:nth-child(3n){background:var(--blush)}
+.card .cstar{position:absolute;top:18px;left:22px;font-size:34px;color:var(--deep);line-height:1}
+.card h4{font:400 24px/1.08 Gloock,serif;overflow-wrap:break-word;margin:0 0 10px;color:var(--ink)}
+.card p{margin:0;font-size:15px;line-height:1.45;color:var(--soft)}
+.shots figure:hover img{transform:scale(1.015)}
+.shots figcaption,.vids figcaption{font-size:13px;color:var(--soft);margin-top:10px;max-width:260px}
+.sklabel{margin:18px 0 0;color:var(--soft)}
+.docs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.docs li{border-bottom:1px solid var(--rose);padding:4px 2px;font-size:14px;font-weight:600;margin-right:10px}
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.client{background:var(--paper);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.client p{color:var(--soft);margin:8px 0 0}
+.client svg.gico{display:block}
+.client>svg:not(.gico){display:none}
+.gart{background:var(--pastel);border-radius:14px;margin:-4px -4px 16px;padding:14px 10px;display:flex;justify-content:center}
+#equipamentos .client:nth-child(even) .gart{background:var(--peach)}
+.gart{position:relative;color:var(--deep);height:130px;align-items:center}
+.gart::before,.gart::after{content:"";position:absolute;border-radius:50%;background:#fff;opacity:.55}
+.gart::before{width:96px;height:96px}
+.gart::after{width:14px;height:14px;right:26%;top:22%;opacity:.8}
+.gart .gico{position:relative;width:64px;height:64px;max-width:none;display:block}
+.gico{width:104px;height:104px;color:var(--deep);margin:0 0 14px}
+.band{position:relative}
+#trabalhos::before,#equipamentos::before,#sobre::before{content:"";position:absolute;top:34px;right:max(5vw,16px);width:44px;height:44px;opacity:.55;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0C53 33 67 47 100 50C67 53 53 67 50 100C47 67 33 53 0 50C33 47 47 33 50 0Z' fill='%23e8a2b8'/%3E%3C/svg%3E") center/contain no-repeat}
+#equipamentos::after,#sobre::after{content:"";position:absolute;left:max(5vw,16px);bottom:28px;width:84px;height:12px;opacity:.7;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 12'%3E%3Cpath d='M0 6c7 0 7-5 14-5s7 10 14 10 7-10 14-10 7 10 14 10 7-10 14-10 7 5 14 5' fill='none' stroke='%23e8a2b8' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+#equipamentos .client{background:linear-gradient(160deg,#fff,var(--pastel) 190%)}
+h2::after{content:"✦";color:var(--rose);font-size:.32em;margin-left:.45em;vertical-align:.9em}
+
+#equipamentos .client h3{font-size:clamp(22px,2.2vw,28px)}
+#videos{background:var(--pastel)!important;color:var(--tx)}
+#videos .lead,#videos figcaption{color:var(--tx2)}
+.vids{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 16px;margin-top:32px}
+.vids figure{flex:0 0 clamp(200px,22vw,250px);margin:0;scroll-snap-align:start}
+.vids video,.vids .ph,.vids .pv img{width:100%;aspect-ratio:9/16;border-radius:16px;object-fit:cover;display:block;background:var(--blush)}
+.vids .ph{display:grid;place-items:center;text-align:center;padding:20px;color:var(--tx2);font-size:14px}
+.pv{position:relative}
+.pv .play{position:absolute;left:50%;top:50%;translate:-50% -50%;width:58px;height:58px;border-radius:50%;background:#faf7f2e6;backdrop-filter:blur(4px)}
+.pv .play::after{content:"";position:absolute;left:23px;top:18px;border-left:16px solid #4a2e28;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.autoral{background:var(--peach)}
+.autoral .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.autoral ol{margin:24px 0 0;padding:0;list-style:none;counter-reset:p;display:grid;gap:0}
+.autoral ol li{counter-increment:p;padding:14px 0;border-top:1px solid var(--line);font-weight:600;display:flex;gap:16px}
+.autoral ol li::before{content:"✦";color:var(--rose)}
+.slides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.slides img{border-radius:12px;box-shadow:0 20px 40px -28px #2e241b80}
+.slides>div:nth-child(2){translate:0 -22px}
+.time{margin-top:32px}
+.job{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.job .yr{font:400 24px Gloock,serif;color:var(--plum)}
+.job small{display:block;font-size:15px;color:var(--plum);font-weight:600;margin:4px 0 6px}
+.job p{margin:0;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:64px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips>span{background:var(--pastel);color:var(--tx);border-radius:99px;padding:7px 15px;font-weight:600;font-size:14px}
+.edu{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.edu b{display:block}
+.edu span{color:var(--soft);font-size:15px}
+.contact{background:var(--blush);color:var(--tx);text-align:center}
+.contact h2{font-size:clamp(40px,6vw,80px);max-width:16ch;margin:0 auto}
+.contact .lead{color:var(--tx2);margin:18px auto 32px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.links a{border:1.5px solid var(--tx);color:var(--tx);border-radius:99px;padding:12px 22px;font-weight:600;text-decoration:none;min-height:48px;display:inline-flex;align-items:center;transition:background .25s,color .25s}
+.links a:hover{background:var(--tx);color:var(--txi);border-color:var(--tx)}
+footer{background:var(--blush);color:var(--tx2);text-align:center;padding:0 16px 32px;font-size:13px}
+#bar{position:fixed;right:16px;bottom:16px;z-index:20;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 32px)}
+#bar button{font:700 15px Manrope,sans-serif;min-height:48px;padding:0 20px;border-radius:99px;border:0;cursor:pointer;background:var(--ink);color:var(--bg);box-shadow:0 10px 30px -10px #0006}
+#bar button.pri{background:var(--deep);color:#fff}
+#bar button[hidden]{display:none}
+#msg{position:fixed;left:50%;bottom:80px;translate:-50% 0;z-index:21;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:600;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center}
+#msg.on{opacity:1}
+body.edit [data-k]{outline:1.5px dashed var(--rose);outline-offset:3px;border-radius:4px;cursor:text}
+body.edit [data-k]:focus{outline:2px solid var(--deep);background:color-mix(in srgb,var(--blush) 45%,transparent)}
+.ed{display:none}
+body.edit .ed{display:inline-flex}
+.add,.del,.swap{font:700 13px Manrope,sans-serif;border:0;border-radius:99px;cursor:pointer;align-items:center;gap:4px;min-height:36px;padding:0 14px}
+.add{background:var(--plum);color:#fff;margin-top:14px}
+.del{background:#fff;color:#9b3a4f;box-shadow:0 2px 10px -4px #0004}
+.swap{background:#2e241b;color:#faf7f2}
+.item{position:relative}
+.item>.del{position:absolute;top:8px;right:8px;z-index:4}
+.mbox{position:relative}
+.post.mbox{position:absolute}
+.mbox .tools{position:absolute;left:8px;right:8px;bottom:36px;gap:6px;flex-wrap:wrap;z-index:4}
+body.edit .mbox .tools{display:flex}
+.prog{position:absolute;inset:0;display:grid;place-items:center;background:#2e241bcc;color:#fff;font-weight:700;border-radius:14px;z-index:5;text-align:center;padding:12px}
+@media(max-width:820px){.hero .wrap,.results .wrap,.case,.autoral .wrap,.two{grid-template-columns:minmax(0,1fr)}.stage{height:clamp(340px,96vw,480px)}nav .hide{display:none}.job{grid-template-columns:minmax(0,1fr);gap:4px}.bars{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <radialGradient id="berry" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff6b81"/><stop offset="1" stop-color="#d81e3f"/></radialGradient>
+  <symbol id="sb" viewBox="0 0 100 100"><path d="M50 0C53 33 67 47 100 50C67 53 53 67 50 100C47 67 33 53 0 50C33 47 47 33 50 0Z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+
+<nav aria-label="Principal">
+ <b><svg width="18" height="18"><use href="#sb"/></svg><span id="navname">Soli Cardoso</span></b>
+ <a href="#trabalhos">Trabalhos</a>
+ <a href="#videos" class="hide">Vídeos</a>
+ <a href="#equipamentos" class="hide">Equipamentos</a>
+ <a href="#sobre" class="hide">Sobre</a>
+ <a href="#contato">Contato</a>
+</nav>
+<main id="app"></main>
+<div id="bar">
+ <button type="button" id="b-edit" hidden>Editar site</button>
+ <button type="button" id="b-undo" hidden>Desfazer</button>
+ <button type="button" id="b-cancel" hidden>Descartar</button>
+ <button type="button" id="b-save" class="pri" hidden>Salvar</button>
+</div>
+<div id="msg" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept="image/*,video/*" hidden>
+
+<script>
+{
+const DEF={"cv": "", "gear": {"title": "Equipamentos", "lead": "O que uso para captar fotos, vídeos e áudio dos conteúdos.", "items": [{"n": "iPhone 16 Pro Max", "ic": "phone", "d": "Captação de fotos e vídeos em alta qualidade para Reels, stories e bastidores."}, {"n": "Microfone Hollyland Lark M2", "ic": "mic", "d": "Microfone de lapela sem fio, para áudio limpo nas gravações."}, {"n": "Estabilizador com luzes embutidas", "ic": "gimbal", "d": "Imagens estáveis e iluminação própria para gravar em qualquer ambiente."}, {"n": "Câmera Nikon Coolpix L100", "ic": "cam", "d": "Câmera semiprofissional para fotos e vídeos."}]}, "name": "Soli Cardoso", "hero": {"role": "Marketing digital · Social media · Branding · Direção criativa", "title": "Marketing que une estratégia, conteúdo e resultado.", "lead": "Sou a Soli (Duda) Cardoso, graduanda em Design de Moda pela UFG. Trabalho com marketing digital, social media, branding, e-commerce, vídeo e fotografia para negócios de diferentes áreas: varejo, e-commerce, beleza, estúdio de tatuagem e moda.", "imgs": ["img/du-site-banner.webp", "img/me-2.webp", "img/mk-1.webp"]}, "results": {"title": "Na Duones, o Instagram cresceu em apenas 1 mês.", "lead": "Com estratégia de conteúdo, campanhas promocionais e uma comunicação digital mais afinada.", "note": "Números do portfólio da Soli. No período, a conta chegou a 4,7 mil seguidores.", "items": [{"l": "Visualizações dos stories", "v": "95"}, {"l": "Visualizações orgânicas", "v": "60"}, {"l": "Contatos e pedidos", "v": "50"}, {"l": "Seguidores", "v": "20"}]}, "work": {"title": "Marcas e trabalhos", "lead": "Varejo, e-commerce, beleza, tatuagem e moda: campanhas, social media, e-commerce, direção criativa, fotografia e vídeo.", "docsLabel": "Também entreguei para a marca:"}, "cases": [{"tags": "Marketing digital, E-commerce, Influenciadoras", "t": "Duones", "b": "Varejo e e-commerce · 2026", "d": "Calendário editorial, campanhas sazonais como o Dia dos Namorados com o cupom AMORDUO, lançamento da calça flare, banners do site, conteúdo de e-commerce, gestão de influenciadoras, endomarketing e análise de métricas.", "m": [{"src": "img/du-promo.webp", "cap": "Banner da promoção de Dia dos Namorados"}, {"src": "img/namorados.webp", "cap": "Post de looks para o Dia dos Namorados"}, {"src": "img/ultima-chance.webp", "cap": "Arte de última chance com cupom"}, {"src": "img/spoiler.webp", "cap": "Teaser do lançamento"}, {"src": "img/capa-flare.webp", "cap": "Capa de Reels da flare"}, {"src": "img/du-site-banner.webp", "cap": "Banner para o site"}, {"src": "img/como-comprar.webp", "cap": "Passo a passo para comprar no site"}, {"src": "img/copa.webp", "cap": "Álbum Copa Duones 2026 (endomarketing)"}, {"src": "img/du-f3.webp", "cap": "Foto de campanha"}, {"src": "img/du-metricas.webp", "cap": "Crescimento de seguidores no período"}]}, {"tags": "Direção criativa, Styling, Casting, Vídeo, Reels", "t": "Maliblue Kids e Beachwear", "b": "Editorial, conteúdo e vídeo · 2026", "d": "Conceito criativo, casting, curadoria de peças e identidade visual do editorial, com guia de maquiagem para as crianças, além de calendário de postagem, roteiros e legendas. Também gravei vídeos para as redes da Maliblue Beachwear: arrume-se comigo, bastidores do lookbook e detalhes das peças.", "m": [{"src": "img/mk-1.webp", "cap": "Editorial Maliblue Kids"}, {"src": "img/mk-2.webp", "cap": "Editorial Maliblue Kids"}, {"src": "img/mk-3.webp", "cap": "Editorial Maliblue Kids"}, {"src": "img/mk-maquiagem.webp", "cap": "Guia de referências de maquiagem do ensaio"}, {"src": "", "poster": "img/mb-arrume.webp", "type": "video", "cap": "Arrume-se comigo (Beachwear)"}, {"src": "", "poster": "img/mb-backstage.webp", "type": "video", "cap": "Backstage do lookbook"}, {"src": "", "poster": "img/mb-detalhes.webp", "type": "video", "cap": "Detalhes da modelagem"}]}, {"tags": "Social media, Campanha, Conteúdo", "t": "Riquezzi Jeans", "b": "Social media · 2024–2025", "d": "Gestão das redes sociais, peças promocionais e conteúdo digital, como a ação de avaliações no Google que premiava o melhor comentário com 20 peças.", "m": [{"src": "img/rq-google.webp", "cap": "Campanha de avaliações no Google"}, {"src": "img/rq-carrossel.webp", "cap": "Carrossel de conteúdo"}]}, {"tags": "Atendimento, Produção, Logística", "t": "Adoro Mar", "b": "Atendimento, produção e logística · 2025", "d": "Na Adoro Mar meu foco foi a operação: atendimento ao cliente, suporte à produção (insumos e escolha de tecidos) e logística dos pedidos, além do e-commerce.", "m": [{"type": "card", "t": "Atendimento ao cliente", "cap": "Contato direto com as clientes, tirando dúvidas e acompanhando cada compra."}, {"type": "card", "t": "Suporte de produção", "cap": "Apoio na compra de insumos e na escolha de tecidos para as coleções."}, {"type": "card", "t": "Logística", "cap": "Organização dos pedidos, embalagem e envio, do recebimento à entrega."}, {"type": "card", "t": "E-commerce", "cap": "Cadastro de produtos e operação da loja online no dia a dia."}]}, {"tags": "Fotografia, Direção de arte", "t": "Mano Rocket", "b": "Fotografia de marca", "d": "Fotografia, composição e narrativa visual de um ensaio que traduz a identidade autêntica e criativa da marca.", "m": [{"src": "img/mr-1.webp", "cap": "Ensaio Mano Rocket"}, {"src": "img/mr-3.webp", "cap": "Ensaio Mano Rocket"}, {"src": "img/mr-2.webp", "cap": "Ensaio Mano Rocket"}, {"src": "img/mr-4.webp", "cap": "Ensaio Mano Rocket"}]}, {"tags": "Vídeo, Reels, TikTok", "t": "Ana Machado Tattoo", "b": "Estúdio de tatuagem", "d": "Captação e roteiro de vídeos para Reels e TikTok do estúdio, mostrando o processo e o resultado das tatuagens.", "m": [{"src": "vid/am-reels.mp4", "poster": "img/am-hatsune.webp", "type": "video", "cap": "Reels da tatuagem Hatsune Miku"}, {"src": "", "poster": "img/am-tattoo.webp", "type": "video", "cap": "Captação do processo"}]}, {"tags": "Social media, Artes", "t": "Carol Freitas Beauty", "b": "Beleza", "d": "Artes para as redes sociais da marca, a partir de fotos profissionais da cliente.", "m": [{"src": "img/cf-1.webp", "cap": "Foto base para as artes"}, {"src": "img/cf-2.webp", "cap": "Foto base para as artes"}]}], "docs": ["Manual de marca", "Universo visual", "Paleta de cores", "Guia de parceria", "Manual para afiliados", "Análise de identidade visual", "Roteiro de documentário institucional", "Calendário editorial"], "clients": [], "videos": {"title": "Reels e vídeos", "lead": "Alguns dos vídeos que gravei e editei para a Duones.", "items": [{"src": "vid/du-favoritas.mp4", "poster": "img/du-v-favoritas.webp", "type": "video", "cap": "Reels peças favoritas"}, {"src": "vid/du-flare.mp4", "poster": "img/du-v-flare.webp", "type": "video", "cap": "Reels flare azul escuro"}, {"src": "vid/du-skcb.mp4", "poster": "img/du-v-skcb.webp", "type": "video", "cap": "Provador com modelo"}, {"src": "vid/du-flpt.mp4", "poster": "img/du-v-flpt.webp", "type": "video", "cap": "Apresentação de peça"}, {"src": "vid/du-pedidos.mp4", "poster": "img/du-v-pedidos.webp", "type": "video", "cap": "Bastidores: pedidos do dia"}]}, "autoral": {"title": "Conteúdo autoral sobre marcas e posicionamento", "lead": "No @soli.cardoso eu analiso marcas e explico o que faz uma comunicação funcionar.", "posts": ["O que observo nos primeiros 30 segundos ao analisar uma marca de moda", "O que este perfil comunica sem dizer uma palavra (Reels)", "Por que algumas marcas parecem maiores do que realmente são", "Ter identidade visual não significa ter posicionamento", "O que enfraquece a percepção de valor de uma marca"], "imgs": ["img/car-1.webp", "img/car-2.webp", "img/car-3.webp"]},
+ jobs:[{y:"2026",c:"Duones",r:"Assistente de marketing e e-commerce",d:"Estratégia digital, calendário editorial, campanhas, influenciadoras, artes e relatórios de desempenho."},{y:"2026",c:"Maliblue Kids",r:"Analista de marketing",d:"Estratégia digital, calendário editorial, casting, conceito criativo e direção do editorial."},{y:"2025",c:"Adoro Mar Moda Praia",r:"Assistente de e-commerce e logística",d:"Operação do e-commerce, cadastro de produtos, pedidos e apoio às campanhas."},{y:"2024–25",c:"Riquezzi Jeans",r:"Assistente administrativo, social media e e-commerce",d:"Redes sociais, conteúdo digital, peças promocionais e suporte ao e-commerce."}],
+ skills:["Marketing digital","Social media","Branding","Copywriting","Planejamento de conteúdo","Marketing de influência","E-commerce","Direção criativa","Styling","Fotografia","Canva","Photoshop","Illustrator","Bling","LINX","Pacote Office"],
+ edu:[{a:"Design de Moda, UFG",b:"Graduação em andamento"},{a:"Desenhista de Moda, SENAI",b:"2020"},{a:"Inglês fluente (B2), FISK",b:"Certificação validada pela Universidade de Michigan, 2019"},{a:"Espanhol",b:"Básico"}],
+ contact:{title:"Vamos conversar sobre a sua marca?",lead:"Goiânia, GO. Atendo marcas e negócios de qualquer segmento.",email:"solissmarketing@gmail.com",linkedin:"https://www.linkedin.com/in/solicardoso/",instagram:"soli.cardoso",whatsapp:"(62) 99932-5482"},
+ footer:"Soli Cardoso · Marketing, conteúdo e direção criativa"
+};
+const clone=o=>JSON.parse(JSON.stringify(o));
+Object.assign(DEF,{"autoral": {"imgs": ["img/car-1.webp", "img/car-2.webp", "img/car-3.webp"], "lead": "No @soli.cardoso eu analiso marcas e explico o que faz uma comunicação funcionar.", "posts": ["O que observo nos primeiros 30 segundos ao analisar uma marca de moda", "O que este perfil comunica sem dizer uma palavra (Reels)", "Por que algumas marcas parecem maiores do que realmente são", "Ter identidade visual não significa ter posicionamento", "O que enfraquece a percepção de valor de uma marca"], "title": "Conteúdo autoral sobre marcas e posicionamento"}, "cases": [{"b": "Varejo e e-commerce · 2026", "d": "Calendário editorial, campanhas sazonais como o Dia dos Namorados com o cupom AMORDUO, lançamento da calça flare, banners do site, conteúdo de e-commerce, gestão de influenciadoras, endomarketing e análise de métricas.", "m": [{"cap": "Banner da promoção de Dia dos Namorados", "src": "img/du-promo.webp"}, {"cap": "Post de looks para Instagram", "id": "b56d9783eb26d1b023da86ba91c31539", "src": "img/b56d9783eb26d1b023da86ba91c31539.png", "type": "image"}, {"cap": "Arte de última chance com cupom", "src": "img/ultima-chance.webp"}, {"cap": "Capa de Reels da flare", "src": "img/capa-flare.webp"}, {"cap": "Banner para o site", "src": "img/du-site-banner.webp"}, {"cap": "Álbum Copa Duones 2026 (endomarketing)", "src": "img/copa.webp"}, {"cap": "Crescimento de seguidores no período", "src": "img/du-metricas.webp"}], "sk": ["Planejamento editorial", "Campanhas sazonais", "Gestão de influenciadoras", "E-commerce", "Endomarketing", "Análise de métricas"], "t": "Duones", "tags": "Marketing digital, E-commerce, Captação e administração de influencers"}, {"b": "Editorial, conteúdo e vídeo · 2026", "d": "Conceito criativo, casting, curadoria de peças e identidade visual do editorial, com guia de maquiagem para as crianças, além de calendário de postagem, roteiros e legendas. Também gravei vídeos para as redes da Maliblue Kids: bastidores do lookbook e detalhes das peças.", "m": [{"cap": "Editorial: conjunto de banho rosa e verde-água", "src": "img/mk-1.webp"}, {"cap": "Editorial: maiô estampado de mangas longas", "src": "img/mk-2.webp"}, {"cap": "Editorial: bebê com roupa de banho e chapéu estampados", "src": "img/mk-3.webp"}, {"cap": "Guia de referências de maquiagem do ensaio", "src": "img/mk-maquiagem.webp"}, {"cap": "Reel: o que acontece antes das fotos?", "src": "img/mk-antes-fotos.webp"}, {"cap": "Reel: POV seu filho indo pra praia", "src": "img/mk-pov-praia.webp"}, {"cap": "Projeto: fotos de catálogo", "src": "img/mk-lookbook-projeto.webp"}, {"cap": "Objetivos do catálogo", "src": "img/mk-lookbook-objetivos.webp"}, {"cap": "Método de trabalho, da escolha das peças ao catálogo", "src": "img/mk-lookbook-metodo.webp"}, {"cap": "Briefing do catálogo Maliblue Kids · capa", "src": "img/mk-brief-1.webp"}, {"cap": "Briefing · proposta de estilo da página", "src": "img/mk-brief-4.webp"}, {"cap": "Briefing · estrutura da página de produto", "src": "img/mk-brief-6.webp"}], "sk": ["Direção criativa", "Casting e styling", "Curadoria de peças", "Roteiros e legendas", "Calendário de postagem", "Gravação de vídeo"], "t": "Maliblue Kids", "tags": "Direção criativa, Styling, Casting, Vídeo, Reels"}, {"b": "Social media · 2024–2025", "d": "Gestão das redes sociais, criação e design do site, peças promocionais e conteúdo digital, como a ação de avaliações no Google que premiava o melhor comentário com 20 peças.", "m": [{"cap": "Campanha de avaliações no Google", "src": "img/rq-google.webp"}, {"cap": "Post para campanha de Black Friday", "id": "542dd802ac4fbe439309cbc5f9a38091", "src": "img/542dd802ac4fbe439309cbc5f9a38091.jpg", "type": "image"}, {"cap": "Categoria para o site", "id": "f677014563ec49c7ab12e606992f9dc4", "src": "img/f677014563ec49c7ab12e606992f9dc4.jpg", "type": "image"}, {"cap": "Campanha de lançamento de março", "src": "img/rq-marco.webp"}, {"cap": "Campanha da calça wide leg", "src": "img/rq-wideleg.webp"}, {"cap": "Banner de frete grátis para o site", "src": "img/rq-banner-frete.webp"}], "sk": ["Gestão de redes sociais", "Design de site", "Desenvolvimento de promoções", "Campanhas", "Conteúdo digital"], "t": "Riquezzi Jeans", "tags": "Social media, Campanha, Conteúdo"}, {"b": "Atendimento, produção e logística · 2025", "d": "Na Adoro Mar meu foco foi a operação: atendimento ao cliente, suporte à produção (insumos e escolha de tecidos) e logística dos pedidos, além do e-commerce.", "m": [{"cap": "Contato direto com as clientes, tirando dúvidas e acompanhando cada compra no pré e no pós-venda.", "t": "Atendimento ao cliente", "type": "card"}, {"cap": "Apoio na compra de insumos e na escolha de tecidos para as coleções.", "t": "Suporte de produção", "type": "card"}, {"cap": "Organização dos pedidos, embalagem e envio, do recebimento à entrega.", "t": "Logística", "type": "card"}, {"cap": "Cadastro de produtos e operação da loja online no dia a dia.", "t": "E-commerce", "type": "card"}], "sk": ["Atendimento ao cliente", "Suporte à produção", "Escolha de insumos e tecidos", "Logística de pedidos", "E-commerce"], "t": "Adoro Mar", "tags": "Atendimento, Produção, Logística"}, {"b": "Fotografia de marca", "d": "Fotografia, composição e narrativa visual de um ensaio que traduz a identidade autêntica e criativa da marca.", "m": [{"cap": "Dupla com camisetas da marca diante de muro grafitado", "src": "img/mr-1.webp"}, {"cap": "Casal com as camisetas da marca no grafite", "src": "img/mr-3.webp"}, {"cap": "Grupo na escadaria, looks coloridos e camisetas estampadas", "src": "img/mr-2.webp"}, {"cap": "Grupo em pé na escadaria, com estilo urbano", "src": "img/mr-4.webp"}], "sk": ["Fotografia de marca", "Composição", "Narrativa visual", "Direção de arte"], "t": "Mano Rocket", "tags": "Fotografia, Direção de arte"}, {"b": "Estúdio de tatuagem", "d": "Pesquisa de público e edição de vídeos para Reels e TikTok do perfil, mostrando o processo e o resultado das tatuagens.", "m": [{"cap": "Tatuagem Hatsune Miku · versão Reels", "poster": "img/am-capa.webp", "src": "vid/am-reels.mp4", "type": "video"}, {"cap": "Tatuagem Hatsune Miku · versão TikTok", "id": "7691788b5521af03b089e6581be47b88", "poster": "img/am-capa.webp", "src": "vid/am-tiktok.mp4", "type": "video"}], "sk": ["Pesquisa de público", "Edição de vídeo", "Reels e TikTok"], "t": "Ana Machado Tattoo", "tags": "Vídeo, Reels, TikTok"}, {"b": "Beleza · vídeo", "d": "Captação e edição de Reels para as redes da Carol Freitas Beauty, gravados com equipamentos pessoais, editados e finalizados com legendas na tela.", "m": [{"cap": "Captação e edição de vídeo", "poster": "img/cf-v-5470b.webp", "src": "vid/cf-5470.mp4", "type": "video"}, {"cap": "Captação e edição de vídeo", "poster": "img/cf-v-4907b.webp", "src": "vid/cf-4907.mp4", "type": "video"}, {"cap": "Captação e edição de vídeo", "poster": "img/cf-v-5471b.webp", "src": "vid/cf-5471.mp4", "type": "video"}], "sk": ["Captação de vídeo", "Edição de Reels", "Uso de equipamentos", "Social media", "Cobertura de eventos"], "t": "Carol Freitas Beauty", "tags": "Captação, Vídeo, Reels"}, {"b": "Pesquisa e conceito", "d": "Trabalhos de pesquisa, conceito e direção de arte desenvolvidos na graduação em Design de Moda da UFG: do sincretismo religioso ao design especulativo, de coleção de modelagem a editorial de moda.", "m": [{"cap": "Proposta principal", "src": "img/ufg-pm-8.webp"}, {"cap": "Moodboard", "src": "img/ufg-es-5.webp"}, {"cap": "Look final", "src": "img/ufg-es-14.webp"}, {"cap": "Referência visual", "src": "img/ufg-ca-9.webp"}, {"cap": "Fotografia do editorial", "src": "img/ufg-ca-10.webp"}, {"cap": "Fotografia do editorial", "src": "img/ufg-ca-11.webp"}, {"cap": "Fotografia do editorial", "src": "img/ufg-ca-12.webp"}], "sk": ["Pesquisa e conceito", "Modelagem", "Moodboards", "Direção de arte"], "t": "Projetos de faculdade · Design de Moda UFG", "tags": "Pesquisa, Conceito, Direção de arte, Moda"}], "clients": [], "contact": {"email": "solissmarketing@gmail.com", "instagram": "soli.cardoso", "lead": "Goiânia, GO. Atendo marcas e negócios de qualquer segmento.", "linkedin": "https://www.linkedin.com/in/solicardoso/", "title": "Vamos conversar sobre a sua marca?", "whatsapp": "(62) 99932-5482"}, "cv": "", "docs": ["Manual de marca", "Universo visual", "Paleta de cores", "Guia de parceria", "Manual para afiliados", "Análise de identidade visual", "Roteiro de documentário institucional", "Calendário editorial"], "edu": [{"a": "Design de Moda, UFG", "b": "8 períodos cursados"}, {"a": "Publicidade e Propaganda", "b": "Estudos em início"}, {"a": "Desenhista de Moda, SENAI", "b": "2020"}, {"a": "Inglês avançado (B2), FISK", "b": "Certificação validada pela Universidade de Michigan, 2019"}, {"a": "Espanhol", "b": "Básico"}], "footer": "Soli Cardoso · Marketing, conteúdo e direção criativa", "gear": {"items": [{"d": "Captação de fotos e vídeos em alta qualidade para Reels, stories e bastidores.", "ic": "phone", "n": "iPhone 16 Pro Max"}, {"d": "Microfone de lapela sem fio, para áudio limpo nas gravações.", "ic": "mic", "n": "Microfone Hollyland Lark M2"}, {"d": "Imagens estáveis e iluminação própria para gravar em qualquer ambiente.", "ic": "gimbal", "n": "Estabilizador com luzes embutidas"}, {"d": "Câmera semiprofissional para fotos e vídeos.", "ic": "cam", "n": "Câmera Nikon Coolpix L100"}], "lead": "O que uso para captar fotos, vídeos e áudio dos conteúdos.", "title": "Equipamentos"}, "hero": {"imgs": ["img/du-site-banner.webp", "img/me-2.webp", "img/4eca9d90d9682b0d1a5d9dce08606076.jpg"], "lead": "Sou a Soli (Duda) Cardoso, cursei oito períodos de Design de Moda na UFG e atualmente estou iniciando os estudos em Publicidade e Propaganda. Trabalho com marketing digital, social media, branding, e-commerce, vídeo e fotografia para negócios de diferentes áreas: varejo, atacado, e-commerce, beleza, estúdio de tatuagem e moda.", "role": "Marketing digital · Social media · Branding · Direção criativa", "title": "Marketing que une estratégia, conteúdo e resultado."}, "jobs": [{"c": "Duones · freelance", "d": "Estratégia digital, calendário editorial, campanhas, influenciadoras, artes e relatórios de desempenho.", "r": "Analista e estrategista de marketing", "y": "2026"}, {"c": "Maliblue Kids", "d": "Estratégia digital, calendário editorial, casting, conceito criativo e direção do editorial.", "r": "Analista de marketing", "y": "2026"}, {"c": "Professora de inglês", "d": "Aulas particulares de inglês desde 2020 e, em 2026, aulas em sala de aula.", "r": "Aulas particulares e em sala de aula", "y": "2020 – hoje"}, {"c": "Adoro Mar Moda Praia", "d": "Operação do e-commerce, cadastro de produtos, pedidos e apoio às campanhas.", "r": "Assistente de e-commerce e logística", "y": "2025"}, {"c": "Riquezzi Jeans", "d": "Redes sociais, conteúdo digital, peças promocionais e suporte ao e-commerce.", "r": "Assistente administrativo, social media e e-commerce", "y": "2024–25"}, {"c": "Instituto do Rim (IRG Hospital)", "d": "Recepção e atendimento a pacientes e acompanhantes, com comunicação clara e acolhedora.", "r": "Assistente de recepção", "y": "2024"}, {"c": "Farm Rio e Lolla Brasil", "d": "Vendas e atendimento ao cliente, na loja e online, com foco em comunicação e relacionamento.", "r": "Vendedora · presencial e online", "y": "2023"}], "name": "Soli Cardoso", "results": {"items": [{"l": "Visualizações dos stories", "v": "95"}, {"l": "Visualizações orgânicas", "v": "60"}, {"l": "Contatos e pedidos", "v": "50"}, {"l": "Seguidores", "v": "20"}], "lead": "De forma 100% orgânica e com estratégia de conteúdo, campanhas promocionais e uma comunicação digital mais afinada.", "note": "Números de relatório de desempenho. A conta tinha cerca de 100 mil seguidores, então os 20% de crescimento equivalem a algo em torno de 20 mil novos seguidores (estimativa).", "title": "Na Duones, o Instagram cresceu em apenas 1 mês."}, "skills": ["Marketing digital", "Social media", "Storymaker", "Branding", "Copywriting", "Planejamento de conteúdo", "Marketing de influência", "E-commerce", "Direção criativa", "Styling", "Fotografia", "Canva", "Photoshop", "Illustrator", "Bling", "LINX", "Pacote Office", "CRM", "Kommo", "Endomarketing"], "videos": {"items": [{"cap": "Edição de vídeo", "poster": "img/du-v-favoritasb.webp", "src": "vid/du-favoritas.mp4", "type": "video"}, {"cap": "Edição de vídeo", "poster": "img/du-v-flareb.webp", "src": "vid/du-flare.mp4", "type": "video"}, {"cap": "Edição de vídeo", "poster": "img/du-v-skcbb.webp", "src": "vid/du-skcb.mp4", "type": "video"}, {"cap": "Bastidores: pedidos do dia", "poster": "img/du-v-pedidosb.webp", "src": "vid/du-pedidos.mp4", "type": "video"}], "lead": "Alguns dos vídeos que gravei e editei para a Duones.", "title": "Reels e vídeos"}, "work": {"docsLabel": "Também entreguei para a marca:", "lead": "Varejo e atacado, e-commerce, beleza, tatuagem e moda: campanhas, social media, administração de site e logística, direção criativa, fotografia e vídeo.", "title": "Marcas e trabalhos"}});
+let C=clone(DEF),saved=null,edit=false,hist=[],db=null,assets=null,ver=0;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okSrc=s=>typeof s==="string"&&(/^(img|vid)\/[\w.-]+$/.test(s)||/^\/_blob\/[\w-]+$/.test(s)||/^https:\/\//.test(s));
+const get=p=>p.split(".").reduce((o,k)=>o?.[k],C);
+const set=(p,v)=>{const ks=p.split(".");const last=ks.pop();ks.reduce((o,k)=>o[k],C)[last]=v};
+// Ícones: Material Symbols (Google), licença Apache 2.0
+const ICO={"phone": "M260-40q-25 0-42.5-17.5T200-100v-760q0-24 18-42t42-18h438q25 0 42.5 17.5T758-860v130q0 13-8.5 21.5T728-700h-67q-11 0-22.5 4.5T619-683l-24 23q-55 0-95 30t-40 90v160q0 50 35 85t85 35h148q13 0 21.5 8.5T758-230v130q0 25-17.5 42.5T698-40H260Zm240-689q9-9 9-21t-9-21q-9-9-21-9t-21 9q-9 9-9 21t9 21q9 9 21 9t21-9Zm80 409q-25 0-42.5-17.5T520-380v-160q0-25 17.5-42.5T580-600h40l31-31q5-5 10-7t11-2h56q6 0 11 2t10 7l31 31h40q25 0 42.5 17.5T880-540v160q0 25-17.5 42.5T820-320H580Zm169.5-90.5Q770-431 770-460t-20.5-49.5Q729-530 700-530t-49.5 20.5Q630-489 630-460t20.5 49.5Q671-390 700-390t49.5-20.5Z", "mic": "M184-692q-14-15-19-34t-5-39q0-48 33-81.5t81-33.5q48 0 81 33.5t33 81.5q0 20-5 39t-19 34H184ZM396-80q-64 0-109.5-45T241-235h-7q-11 0-20-8t-10-19l-34-356q-2-14 7-23.5t23-9.5h148q14 0 23 9.5t7 23.5l-34 356q-1 11-10 19t-20 8h-13q0 39 28 67t67 28q39 0 66.5-28t27.5-67v-490q0-65 45-110t110-45q65 0 110 45t45 110v615q0 13-8.5 21.5T770-80q-13 0-21.5-8.5T740-110v-615q0-39-28-67t-67-28q-39 0-67 28t-28 67v490q0 65-45 110T396-80Z", "gimbal": "M140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H140Zm559-90 83-315q3-12-3-23t-18-14L299-732q-12-4-23 3t-14 19l-83 315q-3 12 3 23t18 14l462 130q12 4 23-3t14-19Z", "cam": "M480-267q72 0 121-49t49-121q0-73-49-121.5T480-607q-73 0-121.5 48.5T310-437q0 72 48.5 121T480-267Zm0-60q-48 0-79-31.5T370-437q0-48 31-79t79-31q47 0 78.5 31t31.5 79q0 47-31.5 78.5T480-327ZM140-120q-24 0-42-18t-18-42v-513q0-23 18-41.5t42-18.5h147l55-66q8-11 20-16t26-5h184q14 0 26 5t20 16l55 66h147q23 0 41.5 18.5T880-693v513q0 24-18.5 42T820-120H140Z"};
+const ico=n=>ICO[n]?`<div class="gart"><svg class="gico" viewBox="0 -960 960 960" aria-hidden="true"><path d="${ICO[n]}" fill="currentColor"/></svg></div>`:"";
+const T=(tag,p,cls="")=>`<${tag} data-k="${p}"${cls?` class="${cls}"`:""}>${esc(get(p))}</${tag}>`;
+const del=p=>`<button type="button" class="del ed" data-del="${p}" aria-label="Remover">Remover</button>`;
+const add=(p,l)=>`<button type="button" class="add ed" data-add="${p}">+ ${l}</button>`;
+function media(p,kind){
+ const m=get(p);
+ if(m.type==="card")return `<figure class="mbox item card"><span class="cstar" aria-hidden="true">✦</span><h4 data-k="${p}.t">${esc(m.t)}</h4><p data-k="${p}.cap">${esc(m.cap)}</p><div class="tools ed">${del(p)}</div></figure>`;
+ const src=okSrc(m.src)?m.src:"";const pos=okSrc(m.poster)?m.poster:"";const v=m.type==="video"||kind==="video";
+ const el=src?(v?`<video src="${esc(src)}" controls playsinline preload="metadata"${pos?` poster="${esc(pos)}"`:""}></video>`:`<img src="${esc(src)}" alt="${esc(m.cap)}" loading="lazy">`)
+  :pos?`<div class="pv"><img src="${esc(pos)}" alt="${esc(m.cap)}" loading="lazy"><span class="play" aria-hidden="true"></span></div>`
+  :`<div class="ph">Sem ${v?"vídeo":"imagem"} ainda.<br>No modo de edição, use "Trocar".</div>`;
+ return `<figure class="mbox item">${el}<div class="tools ed"><button type="button" class="swap" data-swap="${p}" data-kind="${kind}">${v&&!src?"Enviar vídeo":"Trocar"}</button>${del(p)}</div><figcaption data-k="${p}.cap">${esc(m.cap)}</figcaption></figure>`;
+}
+function heroImg(p,cls){const s=get(p);return `<div class="post ${cls} mbox">${okSrc(s)?`<img src="${esc(s)}" alt="">`:""}<div class="tools ed" style="bottom:8px"><button type="button" class="swap" data-swap="${p}" data-kind="image" data-plain="1">Trocar</button></div></div>`}
+function render(){
+ document.title="Portfólio "+C.name;$("navname").textContent=C.name;
+ const R=C.results.items;
+ const k=C.contact;const ig=String(k.instagram).replace(/^@/,"");const wa=String(k.whatsapp).replace(/\D/g,"");
+ $("app").innerHTML=`
+<header class="band hero"><div class="wrap">
+ <div>${T("p","hero.role","role")}${T("h1","hero.title")}${T("p","hero.lead","lead")}
+  <div class="cta"><a class="btn" href="#trabalhos">Ver trabalhos</a><a class="btn ghost" href="#contato">Falar comigo</a>${okSrc(C.cv)?`<a class="btn ghost" href="${esc(C.cv)}" target="_blank" rel="noopener">Ver currículo (PDF)</a>`:""}<button type="button" class="btn ghost ed swap" data-swap="cv" data-kind="pdf" data-plain="1">${okSrc(C.cv)?"Trocar":"Anexar"} currículo (PDF)</button></div></div>
+ <div class="stage">${heroImg("hero.imgs.0","p1 float2")}${heroImg("hero.imgs.1","p2 float")}${heroImg("hero.imgs.2","p3 float2")}
+  <svg class="berry b1 float" viewBox="0 0 100 100" aria-hidden="true"><use href="#sb"/></svg><svg class="berry b2 float2" viewBox="0 0 100 100" aria-hidden="true"><use href="#sb"/></svg><svg class="berry b3 float" viewBox="0 0 100 100" aria-hidden="true"><use href="#sb"/></svg></div>
+</div></header>
+<div class="marq" aria-hidden="true"><div>${[...C.skills.slice(0,10),...C.skills.slice(0,10)].map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>
+<section class="band results" id="resultados"><div class="wrap">
+ <div>${T("h2","results.title")}${T("p","results.lead","lead")}</div>
+ <div><div class="bars">${R.map((r,i)=>{const n=Math.max(0,Math.min(100,parseFloat(r.v)||0));return `<div class="bar item"><span><span data-k="results.items.${i}.l">${esc(r.l)}</span><b>+<span data-k="results.items.${i}.v">${esc(r.v)}</span>%</b></span><div class="track"><div class="fill" style="width:${n}%"></div></div>${del("results.items."+i)}</div>`}).join("")}</div>
+ ${add("results.items","Número")}${T("p","results.note","note")}</div>
+</div></section>
+<section class="band" id="trabalhos"><div class="wrap">
+ ${T("h2","work.title")}${T("p","work.lead","lead")}
+ ${C.cases.map((c,i)=>`<article class="case item">${del("cases."+i)}
+  <div><p class="tags" data-k="cases.${i}.tags" style="margin:0 0 8px">${edit?esc(c.tags):String(c.tags).split(",").map(t=>t.trim()).filter(Boolean).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</p>
+  ${T("h3","cases."+i+".t")}<p><b data-k="cases.${i}.b">${esc(c.b)}</b>. <span data-k="cases.${i}.d">${esc(c.d)}</span></p>
+  ${(c.sk&&c.sk.length)?`<p class="sklabel">Habilidades e capacidades:</p><ul class="docs">${c.sk.map((d,j)=>`<li class="item"><span data-k="cases.${i}.sk.${j}">${esc(d)}</span> <button type="button" class="del ed" data-del="cases.${i}.sk.${j}" aria-label="Remover">×</button></li>`).join("")}</ul>${add(`cases.${i}.sk`,"Habilidade")}`:""}
+  ${i===0?`${T("p","work.docsLabel")}<ul class="docs">${C.docs.map((d,j)=>`<li class="item"><span data-k="docs.${j}">${esc(d)}</span> <button type="button" class="del ed" data-del="docs.${j}" aria-label="Remover">×</button></li>`).join("")}</ul>${add("docs","Entrega")}`:""}</div>
+  <div><div class="shots">${c.m.map((m,j)=>media(`cases.${i}.m.${j}`,"any")).join("")}</div>${add(`cases.${i}.m`,"Imagem ou vídeo")}</div>
+ </article>`).join("")}
+ ${add("cases","Case")}
+${C.clients.length?"":""} <div class="clients">${C.clients.map((c,i)=>`<div class="client item">${del("clients."+i)}${T("h3",`clients.${i}.n`)}${T("p",`clients.${i}.d`)}<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sb"/></svg></div>`).join("")}</div>
+ ${add("clients","Cliente")}
+</div></section>
+<section class="band" id="videos" ><div class="wrap">
+ ${T("h2","videos.title")}${T("p","videos.lead","lead")}
+ <div class="vids">${C.videos.items.map((v,i)=>media("videos.items."+i,"video")).join("")}</div>
+ ${add("videos.items","Vídeo")}
+</div></section>
+<section class="band autoral"><div class="wrap">
+ <div>${T("h2","autoral.title")}${T("p","autoral.lead","lead")}
+  <ol>${C.autoral.posts.map((p,i)=>`<li class="item"><span data-k="autoral.posts.${i}">${esc(p)}</span> <button type="button" class="del ed" data-del="autoral.posts.${i}" aria-label="Remover">×</button></li>`).join("")}</ol>${add("autoral.posts","Post")}</div>
+ <div class="slides">${C.autoral.imgs.map((s,i)=>`<div class="mbox">${okSrc(s)?`<img src="${esc(s)}" alt="Slide de carrossel autoral">`:""}<div class="tools ed" style="bottom:8px"><button type="button" class="swap" data-swap="autoral.imgs.${i}" data-kind="image" data-plain="1">Trocar</button></div></div>`).join("")}</div>
+</div></section>
+<section class="band" id="equipamentos"><div class="wrap">
+ ${T("h2","gear.title")}${T("p","gear.lead","lead")}
+ <div class="clients">${C.gear.items.map((c,i)=>`<div class="client item">${del("gear.items."+i)}${ico(c.ic)}${T("h3",`gear.items.${i}.n`)}${T("p",`gear.items.${i}.d`)}<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sb"/></svg></div>`).join("")}</div>
+ ${add("gear.items","Equipamento")}
+</div></section>
+<section class="band" id="sobre"><div class="wrap">
+ <h2>Experiência</h2>
+ <div class="time">${C.jobs.map((j,i)=>`<div class="job item">${del("jobs."+i)}<div class="yr" data-k="jobs.${i}.y">${esc(j.y)}</div><div>${T("h3",`jobs.${i}.c`)}<small data-k="jobs.${i}.r">${esc(j.r)}</small>${T("p",`jobs.${i}.d`)}</div></div>`).join("")}</div>
+ ${add("jobs","Experiência")}
+ <div class="two">
+  <div><h3>Competências</h3><div class="chips">${C.skills.map((s,i)=>`<span class="item"><span data-k="skills.${i}">${esc(s)}</span> <button type="button" class="del ed" data-del="skills.${i}" aria-label="Remover" style="min-height:24px;padding:0 8px">×</button></span>`).join("")}</div>${add("skills","Competência")}</div>
+  <div><h3>Formação e idiomas</h3><ul class="edu">${C.edu.map((e,i)=>`<li class="item"><b data-k="edu.${i}.a">${esc(e.a)}</b><span data-k="edu.${i}.b">${esc(e.b)}</span> <button type="button" class="del ed" data-del="edu.${i}" aria-label="Remover">×</button></li>`).join("")}</ul>${add("edu","Formação")}</div>
+ </div>
+</div></section>
+<section class="band contact" id="contato"><div class="wrap">
+ ${T("h2","contact.title")}${T("p","contact.lead","lead")}
+ <div class="links">
+  <a href="mailto:${esc(k.email)}" data-k="contact.email">${esc(k.email)}</a>
+  ${/^https:\/\//.test(k.linkedin)?`<a href="${esc(k.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`:""}
+  <a href="https://www.instagram.com/${encodeURIComponent(ig)}/" target="_blank" rel="noopener">@<span data-k="contact.instagram">${esc(ig)}</span></a>
+  <a href="https://wa.me/55${wa.replace(/^55/,"")}" target="_blank" rel="noopener" data-k="contact.whatsapp">${esc(k.whatsapp)}</a>
+ </div>
+ <p class="ed" style="justify-content:center;margin-top:16px;gap:8px;flex-wrap:wrap">LinkedIn: <span data-k="contact.linkedin">${esc(k.linkedin)}</span></p>
+</div></section>
+<footer>${T("span","footer")}</footer>`;
+ if(edit)document.querySelectorAll("[data-k]").forEach(e=>{e.contentEditable="plaintext-only";e.spellcheck=true});
+}
+const msg=t=>{const m=$("msg");m.textContent=t;m.classList.add("on");clearTimeout(msg.t);msg.t=setTimeout(()=>m.classList.remove("on"),3500)};
+const snap=()=>{hist.push(JSON.stringify(C));if(hist.length>60)hist.shift();$("b-undo").disabled=false};
+function bar(){$("b-edit").hidden=edit||!assets||!db;["b-undo","b-cancel","b-save"].forEach(id=>$(id).hidden=!edit);document.body.classList.toggle("edit",edit)}
+const BLANK={"results.items":{l:"Novo número",v:"10"},cases:{tags:"Tag",t:"Novo case",b:"Marca",d:"Descreva o trabalho.",m:[]},clients:{n:"Novo cliente",d:"O que foi feito."},"videos.items":{src:"",cap:"Novo vídeo",type:"video"},"gear.items":{n:"Novo equipamento",d:"Para que serve."},jobs:{y:"2026",c:"Empresa",r:"Cargo",d:"Atividades."},edu:{a:"Curso",b:"Instituição, ano"}};
+$("app").addEventListener("click",e=>{
+ if(!edit)return;
+ const a=e.target.closest("a");if(a&&a.closest("[data-k]")||a&&e.target.closest("[data-k]")){e.preventDefault();return}
+ const d=e.target.closest("[data-del]"),ad=e.target.closest("[data-add]"),sw=e.target.closest("[data-swap]");
+ if(d){snap();const ks=d.dataset.del.split(".");const i=+ks.pop();get(ks.join(".")).splice(i,1);render();return}
+ if(ad){snap();const p=ad.dataset.add;const arr=get(p);let v=BLANK[p];if(!v)v=/\.m$/.test(p)?{src:"",cap:"Legenda"}:"Novo item";arr.push(clone(v));render();if(/\.m$/.test(p)){pick(`${p}.${arr.length-1}`,"any",false)}return}
+ if(sw){pick(sw.dataset.swap,sw.dataset.kind,!!sw.dataset.plain);return}
+});
+$("app").addEventListener("focusin",e=>{const k=e.target.closest("[data-k]");if(edit&&k)k.dataset.before=k.textContent});
+$("app").addEventListener("focusout",e=>{const k=e.target.closest("[data-k]");if(!edit||!k)return;const v=k.textContent.trim();if(v!==k.dataset.before){hist.push(JSON.stringify(C));set(k.dataset.k,v);if(/tags$|results\.items|contact\./.test(k.dataset.k))render()}});
+$("app").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.closest("[data-k]")&&!e.shiftKey){e.preventDefault();e.target.blur()}});
+let target=null;
+function pick(p,kind,plain){target={p,kind,plain};const f=$("file");f.accept=kind==="pdf"?"application/pdf,.pdf":kind==="video"?"video/*":kind==="image"?"image/*":"image/*,video/*";f.value="";f.click()}
+async function shrink(file,box){
+ const url=URL.createObjectURL(file);const v=document.createElement("video");v.src=url;v.muted=true;v.playsInline=true;
+ await new Promise((r,j)=>{v.onloadedmetadata=r;v.onerror=()=>j(new Error("Não consegui ler este vídeo."))});
+ const sc=Math.min(1,720/Math.max(v.videoWidth,v.videoHeight)*(v.videoHeight>v.videoWidth?1.78:1));
+ const cv=document.createElement("canvas");cv.width=Math.round(v.videoWidth*sc/2)*2;cv.height=Math.round(v.videoHeight*sc/2)*2;const g=cv.getContext("2d");
+ const st=cv.captureStream(30);try{const ac=new AudioContext();const src=ac.createMediaElementSource(v);const dst=ac.createMediaStreamDestination();src.connect(dst);dst.stream.getAudioTracks().forEach(t=>st.addTrack(t));v.muted=false}catch(_){}
+ const type=MediaRecorder.isTypeSupported("video/mp4;codecs=avc1")?"video/mp4;codecs=avc1":"video/webm;codecs=vp9";
+ const rate=Math.max(600000,Math.min(2500000,Math.floor(26*8*1024*1024/(v.duration||60))));
+ const rec=new MediaRecorder(st,{mimeType:type,videoBitsPerSecond:rate});const parts=[];rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+ const done=new Promise(r=>rec.onstop=r);rec.start(1000);await v.play();
+ const draw=()=>{if(v.ended||v.paused)return;g.drawImage(v,0,0,cv.width,cv.height);box.textContent="Comprimindo vídeo… "+Math.round(v.currentTime/v.duration*100)+"%";requestAnimationFrame(draw)};draw();
+ await new Promise(r=>v.onended=r);rec.stop();await done;URL.revokeObjectURL(url);
+ return new File(parts,file.name.replace(/\.\w+$/,"")+(type.includes("mp4")?".mp4":".webm"),{type:type.split(";")[0]});
+}
+$("file").addEventListener("change",async()=>{
+ const f=$("file").files[0];if(!f||!target)return;const {p,plain}=target;const isV=f.type.startsWith("video/");
+ const host=document.querySelector(`[data-swap="${p}"]`)?.closest(".mbox");const box=document.createElement("div");box.className="prog";box.textContent="Enviando…";host?.append(box);
+ try{let up=f;if(isV&&f.size>30*1024*1024){up=await shrink(f,box)}
+  box.textContent="Enviando…";const r=await assets.upload(up);const src="/_blob/"+r.id;snap();
+  if(plain)set(p,src);else{const m=get(p);m.src=src;m.type=isV?"video":"image";m.id=r.id}
+  render();msg("Arquivo enviado. Lembre de salvar.")}
+ catch(err){box.remove();msg("Não deu para enviar: "+(err?.message||"erro"))}
+});
+$("b-edit").onclick=()=>{edit=true;hist=[];$("b-undo").disabled=true;bar();render();msg("Clique em qualquer texto para editar.")};
+$("b-undo").onclick=()=>{const h=hist.pop();if(h){C=JSON.parse(h);render()}$("b-undo").disabled=!hist.length};
+$("b-cancel").onclick=()=>{C=clone(saved||DEF);edit=false;bar();render();msg("Alterações descartadas.")};
+$("b-save").onclick=async()=>{document.activeElement?.blur?.();const b=$("b-save");b.disabled=true;b.textContent="Salvando…";
+ try{await db.doc("site/content").set(C);saved=clone(C);edit=false;bar();render();msg("Site salvo.")}catch(err){msg("Não salvou: "+(err?.message||"erro"))}
+ b.disabled=false;b.textContent="Salvar"};
+function merge(d){const o=clone(DEF);for(const k in d)if(d[k]!=null)o[k]=d[k];return o}
+render();bar();
+(async()=>{
+ try{db=await window.claude?.use?.("db")}catch(_){db=null}
+ try{assets=await window.claude?.use?.("assets")}catch(_){assets=null}
+ bar();if(!db)return;
+ db.doc("site/content").onSnapshot(s=>{if(!s.exists){return}saved=merge(s.data());if(!edit){C=clone(saved);render()}},()=>{});
+})();
+}
+</script>
+</body>
+</html>
